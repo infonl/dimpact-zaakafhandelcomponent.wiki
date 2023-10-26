@@ -1,9 +1,0 @@
-### INTELLIJ ###
-*.iml
-.idea
-
-### VSCODE ###
-.vscode/
-
-### just linux things
-*.swp
