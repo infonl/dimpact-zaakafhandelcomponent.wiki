@@ -6,7 +6,7 @@ Ook wel genoemd: Identity en Access Management. Het concept valt uiteen in:
 * Autorisatie = Access management: het registreren, beheren en toepassen van toegangsrechten die personen, organisatie of systemen toegang geven tot functionaliteiten en/of gegevens van systemen.
 De richting van de actie is – in onderstaand diagram – altijd van boven naar beneden. De bovenliggende laag doet een verzoek (request) bijv. toegang tot een applicatie, functie of gegevens, en de onderliggende laag weigert of honoreert dit middels een - evt. asynchroon - antwoord (reply). Er worden nooit dergelijke acties geïnitieerd door de onderste lagen, richting een bovenliggende laag. API’s kunnen echter wel andere API’s aanroepen.
 
-![Authenticatie en Autorisatie](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Authenticatie%20en%20Autorisatie%202021-12-16.png)
+![Authenticatie en Autorisatie](./attachments/images/Authenticatie%20en%20Autorisatie%202021-12-16.png)
 
 ### 5. Interactie-laag / User interface, verbindt met 4. Proces-laag / Logica
 | Niveau 5 naar 4 | Gebruikers naar Applicaties | 

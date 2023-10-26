@@ -2,5 +2,5 @@
 
 ## Classes gebruikt door Zaak Afhandel Component (ZAC) 
 
-![Class Diagram](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Class%20Diagram.png)
+![Class Diagram](./attachments/images/Class%20Diagram.png)
 
