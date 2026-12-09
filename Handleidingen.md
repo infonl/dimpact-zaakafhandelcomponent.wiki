@@ -3,6 +3,11 @@ Handleidingen van de zaakafhandelcomponent (ZAC) als PDF, per release. De nieuws
 De [Generate manual PDFs](https://github.com/infonl/dimpact-zaakafhandelcomponent/actions/workflows/generate-manual-pdfs.yml)
 workflow werkt deze pagina bij elke release bij. Pas deze pagina niet met de hand aan.
 
+## [v5.14.0](https://github.com/infonl/dimpact-zaakafhandelcomponent/releases/tag/v5.14.0) (2026-12-09)
+
+- [Gebruikershandleiding (ZAC-V5.14-gebruikershandleiding.pdf)](https://github.com/infonl/dimpact-zaakafhandelcomponent/releases/download/v5.14.0/ZAC-V5.14-gebruikershandleiding.pdf)
+- [Inrichting zaakafhandelcomponent (ZAC-V5.14-inrichting-zaakafhandelcomponent.pdf)](https://github.com/infonl/dimpact-zaakafhandelcomponent/releases/download/v5.14.0/ZAC-V5.14-inrichting-zaakafhandelcomponent.pdf)
+
 ## [v5.13.0](https://github.com/infonl/dimpact-zaakafhandelcomponent/releases/tag/v5.13.0) (2026-11-25)
 
 - [Gebruikershandleiding (ZAC-V5.13-gebruikershandleiding.pdf)](https://github.com/infonl/dimpact-zaakafhandelcomponent/releases/download/v5.13.0/ZAC-V5.13-gebruikershandleiding.pdf)
